@@ -1,0 +1,28 @@
+WHAT IF? — DEMO PÚBLICA | PREPARAÇÃO PARA GITHUB PAGES
+
+FICHEIROS
+- index.html: entrada principal para hospedagem estática (GitHub Pages).
+- what-if.html: cópia com o nome principal do projeto.
+- index2.html: cópia de segurança da versão entregue.
+
+PUBLICAÇÃO
+1. Crie/abra um repositório GitHub para o WHAT IF?.
+2. Envie os três ficheiros para a raiz do repositório.
+3. Em Settings > Pages, escolha Deploy from a branch.
+4. Selecione a branch main e a pasta /(root), depois Save.
+5. Aguarde a publicação e abra o endereço indicado pelo GitHub Pages.
+
+LIMITES IMPORTANTES DESTA DEMO
+Esta é uma demonstração estática. Não inclui autenticação segura, base de dados multiutilizador,
+pagamentos reais, armazenamento remoto de vídeos, notificações push nem geração real de
+imagens/vídeos por IA. Não recolha dados pessoais nem aceite pagamentos nesta versão.
+O conteúdo e as interações locais do navegador não substituem um backend.
+
+TESTES EXECUTADOS NESTA PREPARAÇÃO
+- Verificação sintática do JavaScript incorporado com Node.js: aprovada.
+- Verificação estrutural básica do HTML: aprovada.
+- Teste de navegador automatizado: não concluído porque o ambiente bloqueou a navegação local.
+Logo, não se declara que todos os fluxos visuais foram validados em navegador.
+
+Manter index2.html como cópia de segurança. Antes de ligar backend, autenticação ou pagamentos,
+implementar regras de segurança no servidor e testar com contas e dados de teste.
