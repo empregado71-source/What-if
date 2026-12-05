@@ -337,6 +337,11 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     }
+
+    /* WHAT IF? interface refinement */
+    .notification-hub,.publish-choice-grid{display:grid;gap:20px}.notification-welcome{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(125deg,#14243b,#101725 65%,#1c1830)}.notification-welcome h2{font-size:clamp(23px,3vw,34px);margin:10px 0}.notification-welcome p{max-width:650px;color:var(--muted);line-height:1.7}.notification-orb,.publish-choice-icon{display:grid;place-items:center;flex:0 0 76px;width:76px;height:76px;border-radius:22px;background:rgba(255,255,255,.07);color:var(--red-light);font-size:30px}.notification-actions{display:flex;flex-wrap:wrap;gap:10px}.notification-feed{display:grid;gap:10px;margin-top:8px}.notification-feed-head{display:flex;align-items:center;justify-content:space-between}.notification-feed-head h2{font-size:19px}.notification-card{display:flex;align-items:center;gap:14px;padding:17px;border:1px solid var(--line);border-radius:15px;background:var(--surface)}.notification-icon{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:13px;background:rgba(255,255,255,.06);color:var(--red-light)}.notification-card strong{display:block}.notification-card p{margin:4px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.notification-time{margin-left:auto;color:var(--muted);font-size:11px}.publish-choice-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0}.publish-choice{padding:25px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}.publish-choice h2{margin:15px 0 8px}.publish-choice p{color:var(--muted);line-height:1.65}.publish-ai{background:linear-gradient(145deg,rgba(29,48,75,.9),rgba(18,22,37,.95))}.upload-form{display:grid;gap:11px;margin-top:18px}.upload-form input,.upload-form select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--night);color:var(--paper);font:inherit}.upload-form input[type=file]{padding:8px}.upload-drop{display:grid;gap:5px;padding:20px;border:1px dashed rgba(255,255,255,.25);border-radius:14px;text-align:center;cursor:pointer}.upload-drop strong{display:flex;justify-content:center;align-items:center;gap:8px}.upload-drop span,.field-hint{color:var(--muted);font-size:11px;line-height:1.55}.profile-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}.profile-stats>div{display:grid;gap:4px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.profile-stats strong{font-size:23px}.profile-stats span{color:var(--muted);font-size:11px}.profile-tabs{display:flex;gap:8px;overflow:auto;padding:5px 0 13px;border-bottom:1px solid var(--line)}.profile-tab{flex:0 0 auto;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);cursor:pointer}.profile-tab.is-active{background:var(--paper);color:var(--night);border-color:var(--paper)}.profile-tab-panel{min-height:160px;padding:22px 0}.profile-video-row{display:grid;gap:5px;padding:14px;border-bottom:1px solid var(--line)}.profile-video-row span{color:var(--muted);font-size:12px}.story-cinema{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(270px,.8fr);gap:0;overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#080d17}.story-cinema-art{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:470px;padding:25px;background:radial-gradient(circle at 70% 25%,rgba(80,139,198,.65),transparent 27%),linear-gradient(145deg,#1d3856,#111b30 55%,#080d17);overflow:hidden}.story-cinema-art:before{content:'';position:absolute;inset:0;background:var(--story-art) center/cover no-repeat;opacity:.36;animation:cinema-drift 18s ease-in-out infinite alternate}.cinema-vignette{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.88),transparent 65%),linear-gradient(90deg,rgba(0,0,0,.25),transparent)}.cinema-tag,.cinema-play,.cinema-caption,.story-progress{position:relative;z-index:1}.cinema-tag{font-size:10px;letter-spacing:1.5px;color:#fff}.cinema-play{align-self:center;display:grid;place-items:center;width:62px;height:62px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(0,0,0,.2);color:white}.cinema-caption h2{font-size:clamp(25px,3vw,38px);margin:0 0 8px}.cinema-caption p{max-width:680px;color:#e0e7f1;line-height:1.65}.story-choice-panel{padding:28px;align-self:center}.story-choice-panel h3{font-size:20px;line-height:1.3;margin:12px 0 20px}.story-choice-panel .choice-list{display:grid;gap:10px}.whatif-options{padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.035)}.whatif-options summary{cursor:pointer;font-weight:700}.whatif-options summary span{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:4px}.whatif-options-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}.whatif-options-grid select{min-width:0;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--night);color:var(--paper)}
+    @keyframes cinema-drift{from{transform:scale(1) translateX(0)}to{transform:scale(1.08) translateX(-1.5%)}}
+    @media(max-width:760px){.publish-choice-grid,.story-cinema{grid-template-columns:1fr}.story-cinema-art{min-height:370px}.profile-stats{grid-template-columns:repeat(2,1fr)}.notification-welcome{align-items:flex-start}.notification-orb{display:none}.whatif-options-grid{grid-template-columns:1fr}.notification-actions .btn{flex:1 1 100%}}
   </style>
 </head>
 <body>
@@ -491,8 +496,8 @@
           <form id="whatifRequestForm" style="display:grid;gap:14px;max-width:820px;">
             <label for="whatifQuestion" style="font-weight:700;">Que hipótese queres transformar em vídeo?</label>
             <textarea id="whatifQuestion" required minlength="8" maxlength="500" rows="4" placeholder="Ex.: E se a Terra tivesse dois sóis?" style="width:100%;resize:vertical;padding:16px;border-radius:12px;border:1px solid rgba(160,180,220,.3);background:#0b1423;color:#f4f7ff;font:inherit;"></textarea>
-            <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;"><label for="whatifDuration">Duração pretendida</label><select id="whatifDuration" style="padding:11px;border-radius:10px;background:#101e32;color:#fff;border:1px solid rgba(160,180,220,.3);"><option value="Até 1 minuto">Até 1 minuto · Gratuito</option><option value="Até 15 minutos">Até 15 minutos · Premium</option></select><button class="btn btn-primary" type="submit">Guardar pedido ${icon('arrow')}</button></div>
-            <p class="footer-note" style="margin:0;">Nesta versão, o pedido é guardado localmente. Ainda não é enviado para uma IA nem gera um ficheiro de vídeo.</p>
+            <details class="whatif-options"><summary>Mais opções de criação <span>Categoria, formato e duração</span></summary><div class="whatif-options-grid"><label for="whatifCategory">Categoria</label><select id="whatifCategory"><option>Ciência</option><option>Tecnologia e futuro</option><option>Natureza</option><option>História alternativa</option><option>Mistérios</option><option>Aventura e fantasia</option><option>Sociedade e futuro</option></select><label for="whatifStyle">Estilo visual</label><select id="whatifStyle"><option>Escolhido automaticamente pela IA</option><option>Cinematográfico realista</option><option>Animação 3D</option><option>Animação 2D</option><option>Documentário</option><option>Preto e branco</option></select><label for="whatifFormat">Tipo de criação</label><select id="whatifFormat"><option value="video">Vídeo E SE...?</option><option value="story">História interativa em vídeo</option></select><label for="whatifDuration">Duração pretendida</label><select id="whatifDuration" style="padding:11px;border-radius:10px;background:#101e32;color:#fff;border:1px solid rgba(160,180,220,.3);"><option value="Até 1 minuto">Até 1 minuto · Gratuito</option><option value="Até 15 minutos">Até 15 minutos · Premium</option></select></div><button class="btn btn-primary" type="submit">Preparar criação ${icon('arrow')}</button>
+            <p class="footer-note" style="margin:0;">A interface prepara o teu pedido. A geração de vídeo por IA requer uma ligação a um serviço de IA; não vamos fingir que um vídeo foi gerado sem essa ligação.</p>
           </form>
         </section>
         ${savedMarkup}${row('Espaço e ciência', whatifs, 'whatif', 'Cenários originais de demonstração')}${row('Oceano e vida', [content.find(item => item.id === 'ocean-video'), content.find(item => item.id === 'two-suns')].filter(Boolean), 'whatif', 'Duração apenas indicativa')}
@@ -501,36 +506,42 @@
     function storyView() {
       const scene = scenes[state.storyNode] || scenes[0];
       const finished = scene.options.length === 0;
-      const progress = [0, 1, 2].map((step, index) => `<span class="${index < Math.min(state.decisions.length, 3) ? 'is-done' : ''}"></span>`).join('');
-      const choices = scene.options.length ? `<div class="choice-list">${scene.options.map((option, index) => `<button class="choice-button" type="button" data-choice="${index}"><span class="choice-number">${index + 1}</span><span>${escapeHTML(option.text)}</span>${icon('chevron')}</button>`).join('')}</div>` : `<button class="btn btn-primary" type="button" data-replay>Recomeçar a experiência ${icon('arrow')}</button>`;
-      return `${pageHeader('EXPERIÊNCIA INTERATIVA', 'As tuas escolhas contam', 'Uma história original de demonstração, com caminhos diferentes e progresso guardado neste dispositivo.')}
-        <section class="story-stage"><div class="story-art" role="img" aria-label="Estação espacial junto a um planeta"></div><div class="story-copy"><div class="story-progress" aria-label="Progresso da história">${progress}</div><span class="eyebrow">${escapeHTML(scene.chapter)}</span><h2>${escapeHTML(scene.title)}</h2><p>${escapeHTML(scene.text)}</p>${choices}<p class="decision-note">${state.decisions.length ? `Decisões guardadas: ${state.decisions.length}` : 'Ainda não fizeste escolhas nesta história.'}</p></div></section>
-        ${row('Outra história para descobrir', stories.filter(item => item.id !== 'station-story'), 'stories')}
-        <p class="footer-note">Esta amostra guarda o progresso e as decisões apenas no armazenamento local deste navegador.</p>`;
+      const progress = [0, 1, 2, 3, 4].map((step, index) => `<span class="${index < Math.min(state.decisions.length, 5) ? 'is-done' : ''}"></span>`).join('');
+      const choices = scene.options.length ? `<div class="choice-list">${scene.options.map((option, index) => `<button class="choice-button" type="button" data-choice="${index}"><span class="choice-number">${index + 1}</span><span>${escapeHTML(option.text)}</span>${icon('chevron')}</button>`).join('')}</div>` : `<button class="btn btn-primary" type="button" data-replay>Recomeçar a aventura ${icon('arrow')}</button>`;
+      return `${pageHeader('AVENTURA INTERATIVA', 'Entra na história', 'Cada capítulo desenrola-se como uma cena de vídeo. As tuas decisões mudam o rumo da aventura e os seus finais.')}
+        <section class="story-cinema"><div class="story-cinema-art"><div class="cinema-vignette"></div><span class="cinema-tag">${escapeHTML(scene.chapter)} · CENA ${String(state.storyNode+1).padStart(2,'0')}</span><span class="cinema-play">${icon('play')}</span><div class="cinema-caption"><h2>${escapeHTML(scene.title)}</h2><p>${escapeHTML(scene.text)}</p></div><div class="story-progress">${progress}</div></div><div class="story-choice-panel"><span class="eyebrow">O QUE VAIS FAZER?</span><h3>A tua próxima decisão pode mudar tudo.</h3>${choices}<p class="decision-note">${state.decisions.length ? `${state.decisions.length} decisões tomadas nesta aventura` : 'A aventura começa com a tua primeira decisão.'}</p></div></section>
+        ${row('Mais aventuras para explorar', stories.filter(item => item.id !== 'station-story'), 'stories')}
+        <p class="footer-note">Esta versão apresenta cenas cinematográficas ilustradas com escolhas ramificadas. Vídeos animados gerados por IA serão ligados quando existir um serviço de geração de vídeo.</p>`;
     }
     function creationView() {
-      const currentFormat = state.ideaFormat;
-      const formats = [{ key: 'reel', text: 'Reel' }, { key: 'whatif', text: 'Vídeo E SE...?' }, { key: 'story', text: 'História interativa' }];
-      const formatButtons = formats.map(format => `<button class="${currentFormat === format.key ? 'is-active' : ''}" type="button" data-format="${format.key}" aria-pressed="${currentFormat === format.key}">${format.text}</button>`).join('');
-      const durationOptions = currentFormat === 'whatif' ? ['Até 1 minuto', 'Até 15 minutos'] : currentFormat === 'reel' ? ['Até 1 minuto'] : ['3 capítulos', '5 capítulos'];
-      const durations = durationOptions.map(value => `<option ${state.ideaDuration === value ? 'selected' : ''}>${escapeHTML(value)}</option>`).join('');
-      const drafts = state.drafts.length ? state.drafts.map(item => `<div class="saved-idea">${escapeHTML(item.text)}<small>${escapeHTML(item.formatLabel)} · ${escapeHTML(item.category)}</small></div>`).join('') : '<div class="empty-state"><strong>Ainda sem ideias guardadas.</strong><span>As ideias que guardares ficam neste dispositivo.</span></div>';
-      return `${pageHeader('CADERNO CRIATIVO', 'Guarda uma ideia', 'Escolhe o formato e regista um ponto de partida para uma criação futura.')}
-        <div class="demo-note">${icon('spark')}<span><strong>Criação assistida não ligada.</strong> Esta página guarda apenas o teu rascunho local; não gera imagens, vídeos nem histórias automaticamente.</span></div>
-        <div class="creation-layout section"><form class="form-block" id="ideaForm"><div class="field"><span class="field-title">Formato</span><div class="segmented" role="group" aria-label="Escolher formato">${formatButtons}</div></div><div class="field"><label for="ideaText">A tua ideia</label><textarea id="ideaText" maxlength="600" placeholder="E se a Lua recebesse uma pequena atmosfera?" required></textarea><span class="field-hint">Até 600 caracteres. A ideia fica privada neste dispositivo.</span></div><div class="field"><label for="ideaCategory">Categoria</label><select id="ideaCategory"><option>Ciência</option><option>Tecnologia e futuro</option><option>Natureza</option><option>História</option><option>Mistérios</option><option>Ideias surpreendentes</option></select></div><div class="field"><label for="ideaDuration">Duração / extensão</label><select id="ideaDuration">${durations}</select><span class="field-hint">Gratuito: vídeos até 1 minuto · Premium: vídeos até 15 minutos.</span></div><div><button class="btn btn-primary" type="submit">Guardar ideia localmente ${icon('arrow')}</button></div></form>
-        <aside class="creation-aside"><div class="side-note"><h3>Rascunhos neste dispositivo</h3><p>As ideias guardadas não são publicadas nem enviadas para um serviço.</p></div><div class="side-note"><h3>Publicação</h3><p>Conteúdo público depende de revisão editorial e de uma integração real.</p></div></aside></div>
-        <section class="section"><div class="section-head"><div><h2 class="section-title">As tuas ideias guardadas</h2><p class="section-subtitle">Privadas neste navegador.</p></div></div><div class="saved-ideas">${drafts}</div></section>`;
+      const published = window.whatIfPublishedVideos || [];
+      return `${pageHeader('ESTÚDIO DE PUBLICAÇÃO', 'Partilha algo com o mundo', 'Escolhe se queres publicar um vídeo que já tens ou criar uma experiência original com IA.')}
+        <div class="publish-choice-grid">
+          <article class="publish-choice"><span class="eyebrow">PUBLICAR CONTEÚDO</span><div class="publish-choice-icon">${icon('play')}</div><h2>Carregar um Reel</h2><p>Escolhe um vídeo do teu computador, adiciona um título e publica-o no teu espaço de Reels.</p><form id="reelUploadForm" class="upload-form"><label class="upload-drop" for="reelVideoFile"><strong>${icon('plus')} Escolher vídeo</strong><span>MP4, WebM ou MOV · Até 1 minuto no plano gratuito</span></label><input id="reelVideoFile" type="file" accept="video/mp4,video/webm,video/quicktime,video/*" required><label for="reelVideoTitle">Título do Reel</label><input id="reelVideoTitle" type="text" maxlength="90" placeholder="Dá um título ao teu vídeo" required><label for="reelVideoCategory">Categoria</label><select id="reelVideoCategory"><option>Ciência</option><option>Tecnologia e futuro</option><option>Natureza</option><option>História</option><option>Mistérios</option><option>Curiosidades</option><option>Entretenimento</option></select><button class="btn btn-primary" type="submit">Publicar Reel ${icon('arrow')}</button><p class="field-hint">Nesta versão, o vídeo fica disponível localmente neste navegador. A publicação pública e a partilha entre utilizadores exigem alojamento de vídeos e contas online.</p></form></article>
+          <article class="publish-choice publish-ai"><span class="eyebrow">CRIAÇÃO ASSISTIDA</span><div class="publish-choice-icon">${icon('spark')}</div><h2>Criar um E SE...? com IA</h2><p>Inventa um cenário, define o estilo e pede à IA para construir um vídeo hipotético ou uma história interativa.</p><button class="btn btn-primary" type="button" data-page="whatif">Abrir criação com IA ${icon('arrow')}</button><p class="field-hint">As opções de categoria, estilo e formato ficam dentro do pedido de criação, não misturadas com a publicação de Reels.</p></article>
+        </div>
+        <section class="section"><div class="section-head"><div><h2 class="section-title">Os teus Reels publicados</h2><p class="section-subtitle">Vídeos que carregaste neste dispositivo.</p></div></div>${published.length ? `<div class="saved-ideas">${published.map(v=>`<article class="saved-idea"><strong>${escapeHTML(v.title)}</strong><small>${escapeHTML(v.category)} · ${escapeHTML(v.name)}</small></article>`).join('')}</div>` : '<div class="empty-state"><strong>Ainda não há publicações.</strong><span>O teu primeiro Reel vai aparecer aqui depois de o carregares.</span></div>'}</section>`;
     }
     function profileView() {
       const completed = state.decisions.length > 0;
       const favorites = content.filter(item => state.favorites.includes(item.id));
-      return `${pageHeader('ESPAÇO PESSOAL', 'Perfil', 'Amostra local — não existe uma conta iniciada.')}
-        <section class="profile-hero"><div class="profile-avatar">WI</div><div><h2>Visitante</h2><p>Perfil de demonstração neste dispositivo</p></div><button class="btn btn-outline btn-small" type="button" data-page="settings">Preferências ${icon('settings')}</button></section>
-        <div class="demo-note">${icon('shield')}<span><strong>Conta não ligada.</strong> O histórico e as escolhas desta amostra ficam apenas no navegador; não há início de sessão.</span></div>
-        <div class="profile-grid"><section class="profile-list"><h3>Experiências iniciadas</h3>${completed ? `<button class="quiet-button" type="button" data-page="stories">${icon('play')} A última mensagem de Europa · ${state.decisions.length} decisões</button>` : '<span class="profile-row">Ainda não começaste uma experiência.</span>'}</section>
-        <section class="profile-list"><h3>Favoritos</h3>${favorites.length ? favorites.map(item => `<button class="quiet-button" type="button" data-open="${item.id}">${icon('bookmark')} ${escapeHTML(item.title)}</button>`).join('') : '<span class="profile-row">Os conteúdos guardados aparecerão aqui.</span>'}</section>
-        <section class="profile-list"><h3>Histórico de visualização</h3><span class="profile-row">Sem histórico nesta amostra.</span></section>
-        <section class="profile-list"><h3>Subscrição</h3><span class="profile-row">Gratuito · pagamentos não configurados</span><button class="quiet-button" type="button" data-page="premium">Ver planos ${icon('arrow')}</button></section></div>`;
+      const liked = content.filter(item => state.reelLikes.includes(item.id));
+      const published = window.whatIfPublishedVideos || [];
+      const following = window.whatIfFollowing || [];
+      const tab = window.whatIfProfileTab || 'published';
+      const tabs = [['published','Vídeos publicados'],['liked','Vídeos com gostos'],['favorites','Favoritos'],['following','A seguir'],['stories','Histórias']];
+      let panel = '';
+      if (tab === 'published') panel = published.length ? published.map(v => `<article class="profile-video-row"><strong>${escapeHTML(v.title)}</strong><span>Reel carregado neste dispositivo · ${escapeHTML(v.name)}</span></article>`).join('') : '<div class="empty-state"><strong>Ainda não publicaste vídeos.</strong><span>Carrega um vídeo na área Criar para o adicionares aqui.</span><button class="btn btn-primary" type="button" data-page="create">Publicar um Reel</button></div>';
+      if (tab === 'liked') panel = liked.length ? liked.map(item => `<button class="quiet-button" type="button" data-open="${item.id}">${icon('heart')} ${escapeHTML(item.title)}</button>`).join('') : '<span class="profile-row">Os vídeos de que gostares aparecerão aqui.</span>';
+      if (tab === 'favorites') panel = favorites.length ? favorites.map(item => `<button class="quiet-button" type="button" data-open="${item.id}">${icon('bookmark')} ${escapeHTML(item.title)}</button>`).join('') : '<span class="profile-row">Os teus conteúdos guardados aparecerão aqui.</span>';
+      if (tab === 'following') panel = following.length ? following.map(name => `<span class="profile-row">${escapeHTML(name)}</span>`).join('') : '<span class="profile-row">As pessoas que seguires aparecerão aqui quando a comunidade estiver ligada.</span>';
+      if (tab === 'stories') panel = completed ? `<button class="quiet-button" type="button" data-page="stories">${icon('play')} Continuar a tua experiência · ${state.decisions.length} decisões</button>` : '<span class="profile-row">As histórias que começares e os teus progressos aparecerão aqui.</span>';
+      return `${pageHeader('ESPAÇO PESSOAL', 'O teu perfil', 'O teu conteúdo, as tuas escolhas e a tua comunidade num só lugar.')}
+        <section class="profile-hero"><div class="profile-avatar">WI</div><div><h2>Visitante</h2><p>Explorador WHAT IF? · Perfil neste dispositivo</p></div><button class="btn btn-outline btn-small" type="button" data-page="settings">Preferências ${icon('settings')}</button></section>
+        <div class="profile-stats"><div><strong>${published.length}</strong><span>Publicados</span></div><div><strong>${liked.length}</strong><span>Gostos</span></div><div><strong>${favorites.length}</strong><span>Favoritos</span></div><div><strong>${following.length}</strong><span>A seguir</span></div></div>
+        <div class="profile-tabs" role="tablist">${tabs.map(([key,label]) => `<button type="button" class="profile-tab ${tab===key?'is-active':''}" data-profile-tab="${key}" role="tab" aria-selected="${tab===key}">${label}</button>`).join('')}</div>
+        <section class="profile-tab-panel"><div class="profile-list">${panel}</div></section>
+        <div class="demo-note">${icon('shield')}<span><strong>Perfil de demonstração.</strong> Os dados ficam neste navegador. Seguidores, sincronização e contas reais precisam de uma ligação a servidor.</span></div>`;
     }
     function settingsView() {
       const settings = [
@@ -552,8 +563,17 @@
         <p class="legal-copy">Os limites diários e semanais não são indicados aqui: precisam de configuração no servidor. Os pagamentos, a subscrição Premium e o plano Pro não estão ligados.</p>`;
     }
     function notificationsView() {
-      return `${pageHeader('CENTRO DE NOTIFICAÇÕES', 'Notificações', 'Nenhuma notificação real é apresentada nesta amostra.')}
-        <div class="empty-state notification-empty">${icon('bell')}<strong>Está tudo tranquilo por aqui.</strong><span>As atualizações só aparecerão quando as notificações estiverem ligadas a uma conta e a um serviço real.</span></div>`;
+      return `${pageHeader('CENTRO DE ATIVIDADE', 'Notificações', 'Acompanha novidades, interações e o que acontece na comunidade WHAT IF?')}
+        <div class="notification-hub">
+          <div class="notification-welcome"><div><span class="eyebrow">A TUA CENTRAL</span><h2>Há sempre algo novo para descobrir.</h2><p>Quando a tua conta estiver ligada, vais encontrar aqui gostos, comentários, novos seguidores e atualizações das tuas histórias.</p></div><div class="notification-orb">${icon('bell')}</div></div>
+          <div class="notification-actions"><button class="btn btn-primary" type="button" data-page="whatif">${icon('spark')} Criar experiência com IA</button><button class="btn btn-outline" type="button" data-page="create">${icon('plus')} Publicar um Reel</button><button class="btn btn-outline" type="button" data-page="stories">${icon('play')} Explorar histórias</button></div>
+          <div class="notification-feed"><div class="notification-feed-head"><h2>Atividade recente</h2><span class="sample-tag">PRÉ-VISUALIZAÇÃO</span></div>
+            <article class="notification-card"><span class="notification-icon">${icon('heart')}</span><div><strong>Gostos e reações</strong><p>Quando alguém gostar dos teus vídeos ou publicações, a atividade aparecerá aqui.</p></div><span class="notification-time">—</span></article>
+            <article class="notification-card"><span class="notification-icon">${icon('message-circle')}</span><div><strong>Comentários e conversas</strong><p>Respostas às tuas publicações e histórias ficarão reunidas nesta área.</p></div><span class="notification-time">—</span></article>
+            <article class="notification-card"><span class="notification-icon">${icon('user')}</span><div><strong>Novos seguidores</strong><p>Descobre quem começou a acompanhar o teu perfil.</p></div><span class="notification-time">—</span></article>
+            <article class="notification-card"><span class="notification-icon">${icon('spark')}</span><div><strong>Novidades WHAT IF?</strong><p>Lançamentos, novas experiências e destaques da comunidade.</p></div><span class="notification-time">—</span></article>
+          </div><p class="footer-note">As notificações reais serão ativadas quando existir autenticação e um serviço online. Esta página já está organizada para essas categorias.</p>
+        </div>`;
     }
     function searchView() {
       const query = (document.getElementById('globalSearch')?.value || '').trim().toLocaleLowerCase('pt-PT');
@@ -579,8 +599,11 @@
           const question = document.getElementById('whatifQuestion').value.trim();
           const duration = document.getElementById('whatifDuration').value;
           if (question.length < 8) { showToast('Escreve uma hipótese com pelo menos 8 caracteres.'); return; }
-          state.drafts.unshift({ text: question, formatLabel: 'Pedido de vídeo E SE...?', category: 'Hipótese personalizada', duration, created: new Date().toISOString() });
-          saveState(); render(); showToast('Pedido guardado neste dispositivo. A geração por IA ainda não está ligada.');
+          const category = document.getElementById('whatifCategory')?.value || 'Ciência';
+          const style = document.getElementById('whatifStyle')?.value || 'Escolhido automaticamente pela IA';
+          const format = document.getElementById('whatifFormat')?.value || 'video';
+          state.drafts.unshift({ text: question, formatLabel: format === 'story' ? 'História interativa em vídeo' : 'Pedido de vídeo E SE...?', category, style, duration, created: new Date().toISOString() });
+          saveState(); render(); showToast('Pedido preparado e guardado. A geração real por IA ainda precisa de integração.');
         });
       }
       if (page === 'create') {
@@ -755,6 +778,39 @@
       if (event.key === 'Escape') { event.target.value = ''; event.target.blur(); }
     });
     window.addEventListener('hashchange', () => setPage(location.hash.slice(1), false));
+    // Local demo interactions for upload, profile tabs and AI-request metadata.
+    window.whatIfPublishedVideos = window.whatIfPublishedVideos || [];
+    window.whatIfFollowing = window.whatIfFollowing || [];
+    window.whatIfProfileTab = window.whatIfProfileTab || 'published';
+    document.addEventListener('click', event => {
+      const tab = event.target.closest('[data-profile-tab]');
+      if (tab) { window.whatIfProfileTab = tab.dataset.profileTab; render(); }
+    });
+    document.addEventListener('submit', event => {
+      if (event.target.id !== 'reelUploadForm') return;
+      event.preventDefault();
+      const file = document.getElementById('reelVideoFile')?.files?.[0];
+      const title = document.getElementById('reelVideoTitle')?.value.trim();
+      const category = document.getElementById('reelVideoCategory')?.value || 'Geral';
+      if (!file || !title) { showToast('Escolhe um vídeo e escreve um título.'); return; }
+      if (!file.type.startsWith('video/')) { showToast('Escolhe um ficheiro de vídeo válido.'); return; }
+      if (file.size > 100 * 1024 * 1024) { showToast('Este protótipo aceita ficheiros até 100 MB.'); return; }
+      const url = URL.createObjectURL(file);
+      window.whatIfPublishedVideos.unshift({ title, category, name: file.name, url, size: file.size });
+      saveState();
+      window.whatIfProfileTab = 'published';
+      render();
+      showToast('Reel adicionado às tuas publicações locais. A publicação pública requer alojamento online.');
+    });
+    // The Reels destination opens directly on a featured item; search remains a separate action.
+    const originalSetPage = setPage;
+    setPage = function(next, updateHash = true) {
+      originalSetPage(next, updateHash);
+      if (next === 'reels') {
+        const featured = reels.concat(content.filter(entry => entry.id === 'fox' || entry.id === 'signals'))[0];
+        if (featured) requestAnimationFrame(() => { if (page === 'reels' && !dialog.open) openReelViewer(featured.id); });
+      }
+    };
     const initial = location.hash.slice(1);
     setPage(allowedPages.includes(initial) ? initial : 'home', false);
   </script>
